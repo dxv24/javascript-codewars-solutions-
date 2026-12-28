@@ -1,0 +1,7 @@
+/*
+upper case and lowercase given string
+convert to lower or upper
+for loop
+if D to to lowercase
+
+*/
