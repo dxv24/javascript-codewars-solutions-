@@ -1,11 +1,4 @@
-//two integar a and b
-//it can be negative or positive
-// sum of these in between
-//loop i = a ;
-/*
-sum = sum+ i
 
-*/
 function getSum(a, b) {
   let sum = 0;
   let max = Math.max(a, b);
